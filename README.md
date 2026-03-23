@@ -1,5 +1,7 @@
 <div align="center">
-  <img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&reversal=true" />
+  <!-- RAINBOW LINE TOP -->
+  <img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
+  <img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/banner-header.gif">
 </div>
 
 <!-- README con soporte multi-idioma (Español/Inglés) -->
@@ -7,24 +9,27 @@
 <!-- INICIO - VERSIÓN EN ESPAÑOL -->
 <div lang="es">
 
-<h1 align="center">
+<!-- GIF Animado a la derecha -->
+<img align="right" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="250" alt="Coding from home">
+
+<h1 align="left">
   Hola, soy José Diego Panta Piscoche
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
 </h1>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/Diego-Panta/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Ingeniero+de+Sistemas;Desarrollador+Fullstack+Junior;Machine+Learning+%7C+Deep+Learning;IA+y+Automatización;Siempre+aprendiendo+tecnologías;¡Bienvenido+a+mi+perfil!&center=true&width=500&height=50&font=Fira%20Code&color=gradient&pause=1000">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Ingeniero+de+Sistemas;Desarrollador+Fullstack+Junior;Machine+Learning+%7C+Deep+Learning;IA+y+Automatización;Siempre+aprendiendo+tecnologías;¡Bienvenido+a+mi+perfil!&center=false&width=500&height=50&font=Fira%20Code&color=gradient&pause=1000">
   </a>
 </p>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/Diego-Panta/">
     <img src="https://komarev.com/ghpvc/?username=Diego-Panta&label=Visitas&color=0e75b6&style=flat" alt="visitor badge" />
   </a>
 </p>
 
-<br>
+<br clear="both">
 
 ## 👨‍💻 Sobre Mí
 
@@ -213,7 +218,8 @@
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=80&color=gradient&section=footer&reversal=true" />
+  <img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/banner-header.gif">
+  <img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
 </div>
 
 ---
